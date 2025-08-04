@@ -1,0 +1,369 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+/* Color de fondo */
+body {
+    background-color: #E0F2FE;
+}
+
+/* Encabezado con fondo oscuro semitransparente */
+header {
+    background: rgba(31, 41, 55, 0.8);
+    width: 100%;
+    padding: 35px 12%;
+    top: 0;
+    position: fixed;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #FFFFFF;
+}
+
+/* Estilo para el nombre en el encabezado */
+.logo {
+    font-size: 25px;
+    color: #FFFFFF;
+    font-weight: 700;
+    transition: 0.5s ease;
+}
+
+/* Efecto al pasar el mouse sobre el logo */
+.logo:hover {
+    color: #3B82F6;
+    text-shadow: 0 0 10px #3B82F6, 0 0 20px #3B82F6;
+    transform: scale(1.1);
+}
+
+/* Enlaces de navegación en el header */
+header a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* Estilos para la barra de navegación */
+.navbar {
+    font-size: 20px;
+    color: #FFFFFF;
+    font-weight: 500;
+    margin: 0 20px;
+    transition: 0.5s ease;
+}
+
+/* Efecto hover y activo en los enlaces de navegación */
+.navbar a:hover,
+.navbar a.active {
+    color: #3B82F6;
+    border-bottom: 3px solid #3B82F6;
+}
+
+/* Botón de contacto en el header */
+.Contactame {
+    padding: 10px 20px;
+    background-color: #FFFFFF;
+    color: #111827;
+    border: 2px solid #3B82F6;
+    border-radius: 8px;
+    letter-spacing: 1px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.5s ease;
+}
+
+/* Efecto al pasar el mouse por el botón Contactame */
+.Contactame:hover {
+    background-color: #3B82F6;
+    box-shadow: 0 0 10px #3B82F6;
+    color: #FFFFFF;
+}
+
+.home {
+    width: 100%;
+    min-height: 100vh;
+    background: #E0F2FE;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 140px 0 60px 0;
+}
+
+.home-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Texto en la sección home */
+.home-content {
+    max-width: 800px;
+    width: 90%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.home-content h1 {
+    font-size: 65px;
+    line-height: 1.2;
+    color: #111827;
+}
+
+.home-content h3 {
+    font-size: 45px;
+    color: #111827;
+}
+
+.home-content p {
+    font-size: 20px;
+    margin: 25px 0 30px;
+    color: #111827;
+}
+
+/* Contenedor de botones */
+.button-box {
+    width: 345px;
+    display: flex;
+    gap: 2em;
+}
+
+/* Estilos para los botones de la home */
+.Boton1,
+.Boton2 {
+    padding: 10px 20px;
+    background-color: #111827;
+    color: #FFFFFF;
+    border: 2px solid #3B82F6;
+    border-radius: 8px;
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+/* Efecto hover para los botones */
+.Boton1:hover,
+.Boton2:hover {
+    background-color: #FFFFFF;
+    color: #3B82F6;
+    border: 2px solid #111827;
+}
+
+/* Contenedor de la imagen principal */
+.img-box {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+/* Imagen con sombra y forma circular */
+.img-box img {
+    border-radius: 50%;
+    width: 350px;
+    box-shadow: 0 0 25px #3B82F6, 0 0 50px #3B82F6;
+    object-fit: cover;
+}
+
+/* Habilidades: fondo oscuro */
+.about {
+    width: 100vw;
+    min-height: 100vh;
+    background: #1F2937;
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+    padding: 0;
+    margin: 0;
+    gap: 60px;
+}
+
+/* Imagen en Habilidades (antes se llamaba about me) */
+.about-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+    min-width: 250px;
+}
+
+.about-img img {
+    border-radius: 50%;
+    width: 100%;
+    max-width: 300px;
+    box-shadow: 0 0 25px #3B82F6, 0 0 50px #3B82F6;
+    object-fit: cover;
+}
+
+/* Contenedor del texto en habilidades */
+.about-content {
+    max-width: 600px;
+    width: 100%;
+    color: #FFFFFF;
+    padding: 60px 40px;
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.about-content h2,
+.about-content h3,
+.about-content p {
+    color: #aac8de;
+}
+
+.about-content h2 {
+    font-size: 42px;
+}
+
+.about-content h3 {
+    font-size: 36px;
+    margin: 2em 0 1em;
+}
+
+.about-content p {
+    font-size: 20px;
+    margin: 2em 0 3em;
+}
+
+/* Encabezado de la sección de contacto */
+.Contactame-form h2 {
+    text-align: center;
+    margin-top: 3em;
+    margin-bottom: 1em;
+    font-size: 36px;
+    background: linear-gradient(90deg, #152d61 0%, #0e2a57 100%);
+    color: #fff;
+    padding: 0.7em 0;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 4px 24px rgba(59,130,246,0.15);
+    letter-spacing: 2px;
+    font-weight: 800;
+    border: none;
+}
+
+/* Contenedor del formulario */
+.Contactame-form form {
+    max-width: 50em;
+    margin: 1rem auto;
+    text-align: center;
+    margin-bottom: 3em;
+}
+
+/* Fila con inputs alineados */
+.Contactame-form form .input-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Inputs y textarea del formulario */
+.Contactame-form form .input-box input,
+.Contactame-form form textarea {
+    width: 100%;
+    padding: 1.5em;
+    font-size: 18px;
+    color: #111827;
+    background: #f2f4fa;
+    border-radius: .8rem;
+    margin: 1rem 0;
+    resize: none;
+}
+
+/* Pie de página */
+.footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    padding: 40px 0;
+    background-color: #1F2937;
+}
+
+/* Contenedor de íconos de redes sociales */
+.footer .social {
+    text-align: center;
+    padding-bottom: 25px;
+    color: #FFFFFF;
+}
+
+/* Estilo para los íconos*/
+.footer .social a {
+    font-size: 24px;
+    color: #FFFFFF;
+    border: 2px solid #3B82F6;
+    width: 40px;
+    height: 40px;
+    line-height: 38px;
+    display: inline-block;
+    text-align: center;
+    border-radius: 50%;
+    margin: 0 10px;
+    box-shadow: inset 0 0 10px #3B82F6, inset 0 0 10px #3B82F6;
+    transition: 0.5s ease;
+}
+
+.footer .social a:hover {
+    transform: scale(1.2) translateY(-10px);
+    color: #3B82F6;
+    border: 2px solid #3B82F6;
+}
+
+/* Lista de enlaces en el footer */
+.footer ul {
+    text-align: center;
+    padding: 0;
+    margin-top: 0;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* Estilo para enlaces individuales */
+.footer ul li a {
+    color: #FFFFFF;
+    border-bottom: 3px solid transparent;
+    transition: 0.5s ease;
+}
+
+.footer ul li a:hover {
+    border-bottom: 3px solid #3B82F6;
+}
+
+.footer ul li {
+    display: inline-block;
+    padding: 0 15px;
+}
+
+/* Texto de derechos reservados */
+.footer .copyright {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #FFFFFF;
+}
+
+
+#saludo {
+    color: #3B82F6;
+    font-style: italic;
+}
+
+#descripcion {
+    background-color: #89abb6;
+    padding: 10px;
+    border-left: 5px solid #3B82F6;
+}

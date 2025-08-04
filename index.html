@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi Portfolio</title>
+    <!-- Enlace a la biblioteca de íconos -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo"><span>Valentina </span>Martínez</a>
+        <!-- Distintas secciones en el header -->
+        <nav class="navbar">
+            <a href ="#" class="active">Portfolio</a>
+            <a href="#">Sobre mí</a>
+            <a href="#">Habilidades</a>
+            <a href="#">Educación</a>
+        </nav>
+        <!-- Botón para contacto rápido -->
+        <a href="#" class="Contactame">Contactame</a>
+    </header>
+
+    <section class="home">
+        <div class="home-main">
+            <!-- Texto de presentación -->
+            <div class="home-content">
+                    <h3 id="saludo">¡Hola!</h3>
+                    <h1> Valentina Martínez</h1>
+                    <p id="descripcion">Actualmente soy estudiante de Ingeniería en Computación en la Facultad de Ingeniería de la
+                    Universidad de la República (Udelar) y estoy complementando mi formación con el aprendizaje de desarrollo web.</p>
+                   <div class="button-box">
+                    <!-- Botones de acción: ver CV y experiencia (en desarrollo) -->
+                    <button class="Boton1">Ver mi cv</button>     
+                    <button class="Boton2">Experiencia</button>
+                </div>
+            </div>
+            <!-- Imagen de perfil -->
+            <div class="img-box">
+                <img src="image.jpg" alt="Imagen de Valentina Martínez">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección "Sobre mí": habilidades técnicas y personales -->
+    <section class="about">
+        <div class="about-img">
+            <img src="image.jpg" alt="Imagen de Valentina Martínez">
+        </div>
+        <div class="about-content">
+            <h2 class="heading"> Habilidades técnicas</h2>
+            <p> Cuento con conocimientos de C++ y un manejo básico de tecnologías web como HTML, CSS y JavaScript.</p>
+            <h3> Habilidades transversales</h3>
+            <p>Me considero una persona responsable, puntual y con capacidad para resolver problemas de forma autónoma. Soy
+            autodidacta, me adapto con facilidad a nuevos desafíos y valoro el trabajo en equipo. Además, me caracterizo por mi
+            proactividad, empatía, autocrítica y rápida capacidad de aprendizaje.</p>
+            <!-- Botón para ir a experiencia (en desarrollo) -->
+            <a href="#" class="Boton2">Experiencia</a>
+        </div>
+    </section>
+
+    <!-- Sección de formulario de contacto -->
+    <section class="Contactame-form">
+        <h2 class="Contactame"> Contactame </h2>
+        <form action="#">
+
+            <div class="input-box">
+                <input type="text" placeholder="Nombre completo" required>
+                <input type="email" placeholder="Correo electrónico" required>
+            </div>
+
+            <div class="input-box">
+                 <input type="number" placeholder="Número de telefono" required>
+                 <input type="text" placeholder="Asunto" required>
+             </div>
+
+             <textarea name="" id="" cols="30" rows="10" placeholder="Mensaje" required></textarea>
+            <!-- Botón para enviar el formulario -->
+             <input type="submit" value="Mandar mensaje"
+             class="Boton1">
+
+        </form>
+    </section>
+ 
+    <!-- Pie de página con enlaces y redes sociales -->
+    <footer class="footer">
+        <!-- Iconos sociales (a completar con enlaces reales) -->
+        <div class="social">
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-linkedin-square'></i></a>
+            <a href="#"><i class='bx bxl-twitter'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+        </div>
+        <!-- Lista de enlaces adicionales -->
+        <ul class="list">
+            <li>
+                <a href="#">Servicios</a>
+            </li>
+            <li>
+                <a href="#">Sobre mi</a>
+            </li>
+            <li>
+                <a href="#">Contactos</a>
+            </li>
+            <li>
+                <a href="#">Privacy politics</a>
+            </li>
+        </ul>
+        <!-- Derechos reservados -->
+        <p class="copyright">© 2025 Valentina Martínez. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
